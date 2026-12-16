@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "title": "₹192.85 Crores",
+      "label": "Burdwan–Katwa Road (4-lane, 45 km)",
+      "desc": "Technical appraisal for widening & strengthening — PWD West Bengal",
+      "icon": "🛣️",
+      "color": "#FF7A1A"
+    },
+    {
+      "title": "₹37.44 Crores",
+      "label": "Garia–Mathurapur Road (20 km)",
+      "desc": "Strengthening of Diamond Harbour Division highway — PWD WB",
+      "icon": "🏗️",
+      "color": "#2447D6"
+    },
+    {
+      "title": "₹24.67 Crores",
+      "label": "6000 MT Cold Storage DPR",
+      "desc": "Complete DPR for Patrasayar TCAMS cold storage — NABARD",
+      "icon": "🏢",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "₹22 Crores",
+      "label": "Water Body Rejuvenation",
+      "desc": "Ongoing — Jhargram large water body — Paschimanchal Unnayan Parshad",
+      "icon": "💧",
+      "color": "#0EA5E9"
+    },
+    {
+      "title": "₹19.97 Crores",
+      "label": "Jagatpur–Dharampota Embankment (24 km)",
+      "desc": "Road embankment protection & strengthening — PWD Hooghly",
+      "icon": "🪨",
+      "color": "#16A34A"
+    },
+    {
+      "title": "19 DPRs",
+      "label": "RIDF XXIX Roads Package",
+      "desc": "Preparation of 19 DPRs for NABARD Rural Infrastructure Fund — NABCONS",
+      "icon": "📋",
+      "color": "#D946EF"
+    }
+  ]
+}

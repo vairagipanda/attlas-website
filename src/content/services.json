@@ -1,0 +1,124 @@
+{
+  "items": [
+    {
+      "id": "geotechnical-investigation",
+      "title": "Geotechnical Investigation",
+      "emoji": "🪨",
+      "color": "#2447D6",
+      "image": "/images/services/geotechnical-work.jpeg",
+      "summary": "Detailed geotechnical investigations providing essential subsurface information for foundation design and construction planning.",
+      "points": [
+        "Drilling of boreholes, Standard Penetration Test (SPT), and core sampling",
+        "Laboratory testing of soil and rock for physical and chemical properties",
+        "Determination of soil bearing capacity and foundation recommendations",
+        "Geotechnical Investigation Reports in accordance with IS codes",
+        "Groundwater level monitoring and soil resistivity testing"
+      ]
+    },
+    {
+      "id": "highway-bridge-engineering",
+      "title": "Highway & Bridge Engineering",
+      "emoji": "🛣️",
+      "color": "#FF7A1A",
+      "image": "/images/services/highway-bridge.jpg",
+      "summary": "Integrated transportation engineering solutions for roadways and bridge structures.",
+      "points": [
+        "Detailed Project Reports (DPR) for highways, bridges, and jetties",
+        "Pavement design (flexible and rigid) as per IRC and IS standards",
+        "Geometric design and alignment studies",
+        "Cross drainage structure design and hydraulic analysis",
+        "Traffic volume studies, road safety audits, and intersection design",
+        "BOQs, drawings, and construction cost estimates"
+      ]
+    },
+    {
+      "id": "building-industrial-infrastructure",
+      "title": "Building & Industrial Infrastructure",
+      "emoji": "🏗️",
+      "color": "#8B5CF6",
+      "image": "/images/services/building-industrial.jpg",
+      "summary": "Complete consultancy for planning and development of public and private infrastructure projects.",
+      "points": [
+        "DPR preparation for food godowns, warehouses, and cold storage units",
+        "Master planning and design of multi-specialty hospitals and institutional buildings",
+        "Design and layout of residential housing complexes and government facilities",
+        "Structural design, electrical & plumbing layout, and cost estimation"
+      ]
+    },
+    {
+      "id": "water-body-rejuvenation",
+      "title": "Water Body Rejuvenation",
+      "emoji": "💧",
+      "color": "#0EA5E9",
+      "image": "/images/services/water-body.jpg",
+      "summary": "Sustainable, technically driven solutions for restoration and conservation of natural and artificial water bodies.",
+      "points": [
+        "Topographic and contour surveys using advanced techniques",
+        "Hydrological and bathymetric surveys for volume estimation and flow patterns",
+        "DPR for desilting, embankment protection, and ecological landscaping",
+        "Stormwater inflow analysis and outlet redesign for enhanced retention",
+        "Environmental planning for biodiversity and recreational integration"
+      ]
+    },
+    {
+      "id": "environmental-engineering",
+      "title": "Environmental Engineering",
+      "emoji": "🌿",
+      "color": "#16A34A",
+      "image": "/images/services/environmental.jpg",
+      "summary": "Environmental services ensuring compliance with national regulations and eco-friendly infrastructure development.",
+      "points": [
+        "Design and DPR for Sewage Treatment Plants (STP) and Wastewater Treatment Plants (WWTP)",
+        "Air, Noise, and Water Pollution Reports (AIPR)",
+        "Stormwater Drainage Systems and Rainwater Harvesting structures",
+        "Environmental Impact Assessment (EIA) and clearance support",
+        "Green building consultancy and sustainable development strategies"
+      ]
+    },
+    {
+      "id": "site-supervision-project-management",
+      "title": "Site Supervision & Project Management",
+      "emoji": "📋",
+      "color": "#E11D48",
+      "image": "/images/services/site-supervision.jpg",
+      "summary": "End-to-end supervision and technical monitoring ensuring construction quality, cost control, and timelines.",
+      "points": [
+        "Day-to-day site supervision for civil, structural, and MEP works",
+        "Quality control and testing of construction materials on-site",
+        "Progress monitoring, contractor coordination, and reporting",
+        "Supervision of industrial buildings, warehouses, and government facilities",
+        "Verification of contractor work against approved drawings and specifications"
+      ]
+    },
+    {
+      "id": "geotechnical-laboratory-testing",
+      "title": "In-House Geotechnical Laboratory",
+      "emoji": "🔬",
+      "color": "#0D9488",
+      "image": "/images/services/geotechnical-laboratory.jpg",
+      "summary": "NABL-accredited laboratory equipped with state-of-the-art instruments for accurate and reliable testing.",
+      "points": [
+        "Soil classification, moisture content, Atterberg limits, and compaction tests",
+        "CBR, Unconfined Compression, Triaxial, Direct Shear, and Consolidation tests",
+        "Specific gravity, permeability, and chemical analysis of soil and water",
+        "Testing as per IS 2720 series and other Indian/International standards",
+        "Fast turnaround with computerized report generation"
+      ]
+    },
+    {
+      "id": "urban-recreational-infrastructure",
+      "title": "Urban & Recreational Infrastructure",
+      "emoji": "🏙️",
+      "color": "#D946EF",
+      "image": "/images/services/urban-recreational.jpeg",
+      "summary": "Design and DPR preparation for urban beautification and sustainable recreational projects.",
+      "points": [
+        "Green City Mission initiatives and urban landscaping",
+        "Tourism infrastructure — walkways, ghats, lighting, and signage",
+        "Biodiversity parks, musical fountains, and water features",
+        "Children's parks, amphitheaters, and open-air recreational spaces",
+        "Sustainable materials, smart lighting, and accessibility features"
+      ]
+    }
+  ]
+}

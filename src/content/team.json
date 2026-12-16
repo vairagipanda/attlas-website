@@ -1,0 +1,53 @@
+{
+  "director": {
+    "name": "Kanchan Roy Chowdhury",
+    "role": "Director",
+    "experience": "30+ Years Experience",
+    "qualifications": "B.C.E. (J.U.), M.I.G.S., M.I.E. · Life Member, Indian Geotechnical Society (LM-3591) · Empanelled Geotechnical Engineer of NKDA (Class-I), M.E.D. (Class-I), KMC (Class-I)",
+    "photo": "",
+    "quote": "Engineering is not merely about constructing structures — it is about building trust, safety and a stronger tomorrow for the communities we serve.",
+    "bio": "Mr. Kanchan Roy Chowdhury, Director of Attlas Engineers 'N' Constructors Pvt. Ltd., brings over 30 years of professional experience in civil and infrastructure engineering. His core expertise lies in geotechnical investigation, foundation engineering, and DPR of highway and bridge design works. He possesses strong technical skills in soil mechanics, structural analysis, project execution, and quality assurance, with a deep understanding of IS and IRC standards. His leadership blends technical proficiency with strategic planning, driving the company's successful execution of diverse public and private sector projects. Known for his precision, foresight, and commitment to excellence, Mr. Chowdhury continues to guide the firm with innovation and integrity."
+  },
+  "members": [
+    {
+      "name": "Sayak Chatterjee",
+      "role": "Project Co-ordinator",
+      "experience": "3+ Years Experience",
+      "qualifications": "B.Tech (Civil Engineering)",
+      "photo": "",
+      "bio": "A young and energetic Civil Engineer with experience in DPR preparation and site supervision across various infrastructure projects. He actively leads project-related tasks, including DPR drafting, technical vetting, and project management consultancy, ensuring timely and quality project delivery in coordination with his team."
+    },
+    {
+      "name": "Er. Saraswat Dey",
+      "role": "Chief Manager & Technical Head",
+      "experience": "7+ Years Experience",
+      "qualifications": "B.Tech (Civil Engineering), M.Tech (Environmental Engineering)",
+      "photo": "",
+      "bio": "Brings specialized expertise in environmental engineering projects, along with extensive experience in preparing Detailed Project Reports (DPRs) for highways, bridges, and geotechnical investigations. He also oversees the company's financial operations, ensuring efficient project budgeting and resource management."
+    },
+    {
+      "name": "Er. Puspita Khutia",
+      "role": "Geotechnical & CAD Specialist",
+      "experience": "4+ Years Experience",
+      "qualifications": "B.Tech (Civil Engineering)",
+      "photo": "",
+      "bio": "An integral part of our team, specialising in geotechnical report preparation and AutoCAD drafting. She has worked on numerous road infrastructure projects, delivering accurate technical documentation and detailed engineering drawings. Her precision, technical knowledge, and dedication contribute significantly to project execution."
+    },
+    {
+      "name": "Er. Amit Kr Majumder",
+      "role": "Laboratory Testing Engineer",
+      "experience": "3+ Years Experience",
+      "qualifications": "Diploma & B.Tech (Civil Engineering)",
+      "photo": "",
+      "bio": "A dedicated Laboratory Testing Engineer responsible for conducting a wide range of soil and material tests. He ensures accurate and reliable results through meticulous testing procedures and adherence to standards. His expertise plays a crucial role in maintaining the quality and credibility of the NABL-accredited laboratory."
+    },
+    {
+      "name": "Er. Bisal Dey",
+      "role": "Geoinformatics Specialist",
+      "experience": "2+ Years Experience",
+      "qualifications": "Diploma, B.Tech (Civil Engineering) & PGD in Applied Geoinformatics (J.U.)",
+      "photo": "",
+      "bio": "With a strong academic foundation, Bisal Dey offers valuable expertise in civil engineering design, geospatial mapping, and data analysis. His proficiency enhances accurate planning, efficient survey integration, and informed decision-making in both infrastructure development and geotechnical investigations."
+    }
+  ]
+}

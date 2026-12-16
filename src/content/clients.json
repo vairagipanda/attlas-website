@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "name": "AMUL",
+      "logo": "/images/clients/amul.jpg"
+    },
+    {
+      "name": "Bengal HCCI",
+      "logo": "/images/clients/bengal-hcci.jpeg"
+    },
+    {
+      "name": "Bharat Elevators & Engineers Pvt. Ltd.",
+      "logo": "/images/clients/bharat-elevators.jpg"
+    },
+    {
+      "name": "Eastern Railway",
+      "logo": "/images/clients/eastern-railway.gif"
+    },
+    {
+      "name": "Gokul Agro Resources",
+      "logo": "/images/clients/gokul.jpeg"
+    },
+    {
+      "name": "Hyundai",
+      "logo": "/images/clients/hyundai.jpg"
+    },
+    {
+      "name": "Ion Exchange",
+      "logo": "/images/clients/ion-exchange.png"
+    },
+    {
+      "name": "KMDA",
+      "logo": "/images/clients/kmda.jpg"
+    },
+    {
+      "name": "MBL",
+      "logo": "/images/clients/mbl.jpeg"
+    },
+    {
+      "name": "NABARD",
+      "logo": "/images/clients/nabard.jpg"
+    },
+    {
+      "name": "NABCONS",
+      "logo": "/images/clients/nabcons.jpeg"
+    },
+    {
+      "name": "NKDA",
+      "logo": "/images/clients/nkda.jpeg"
+    },
+    {
+      "name": "PHE, West Bengal",
+      "logo": "/images/clients/phe-west-bengal.jpeg"
+    },
+    {
+      "name": "PUP, West Bengal",
+      "logo": "/images/clients/pup-west-bengal.png"
+    },
+    {
+      "name": "PWD, West Bengal",
+      "logo": "/images/clients/pwd-west-bengal.png"
+    },
+    {
+      "name": "Urban Development Dept.",
+      "logo": "/images/clients/urban-development.jpg"
+    },
+    {
+      "name": "SENBO",
+      "logo": "/images/clients/senbo.jpg"
+    },
+    {
+      "name": "South Eastern Railway",
+      "logo": "/images/clients/south-eastern-railway.jpeg"
+    },
+    {
+      "name": "SXJ Rocks",
+      "logo": "/images/clients/sxj-rocks.jpg"
+    },
+    {
+      "name": "The Indure Pvt. Ltd.",
+      "logo": "/images/clients/the-indure.png"
+    }
+  ]
+}

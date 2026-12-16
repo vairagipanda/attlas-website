@@ -1,0 +1,66 @@
+{
+  "categories": [
+    {
+      "id": "geotechnical",
+      "title": "Geotechnical Projects",
+      "color": "#2447D6",
+      "projects": [
+        { "name": "Sub soil investigation and development of economic foundation system for execution of mega PWS to Cuttack district village in Nischintakailli block of Cuttack", "client": "Blue Star Limited", "cost": "₹1.3 Lakhs", "status": "Delivered" },
+        { "name": "Sub soil investigation, report preparation and soil testing work for Haldia (WB) plant", "client": "Gokul Agro Resources Ltd.", "cost": "₹2.82 Lakhs", "status": "Delivered" },
+        { "name": "Sub soil investigation for proposed 70 TPD dry waste plastic processing plant at Dharampur trenching ground, Sukantanagar, Chinsurah Municipality, Hooghly", "client": "Institute for Steel Development and Growth (INSDAG)", "cost": "₹1.21 Lakhs", "status": "Delivered" },
+        { "name": "Sub soil investigation for Arsenic-cum-Iron Removal Plant (AIRP) of 65 m³/hr at Subarnabihar Zone-II Water Supply Scheme, Krishnanagar-I Block, Nadia Division, PHE Dte.", "client": "Effluent & Water Treatment Engineers (P) Ltd.", "cost": "", "status": "Delivered" },
+        { "name": "Sub soil investigation for AIRP of 42 m³/hr for Ground Based Water Supply Scheme at Bareya Zone-II, Tehatta-II Block, Nadia Division, PHE Dte.", "client": "Effluent & Water Treatment Engineers (P) Ltd.", "cost": "", "status": "Delivered" },
+        { "name": "Sub soil investigation for AIRP of 45 m³/hr for Hatkhola Water Supply Scheme, Chapra Block, Nadia Arsenic Civil Division-II, PHE Dte.", "client": "Effluent & Water Treatment Engineers (P) Ltd.", "cost": "", "status": "Delivered" },
+        { "name": "Sub soil investigation for AIRP of 120 m³/hr at Tungi Water Supply Scheme, Krishnaganj Block, Nadia Division, PHE Dte. — including 3 months trial run and 3 years O&M", "client": "Effluent & Water Treatment Engineers (P) Ltd.", "cost": "", "status": "Delivered" },
+        { "name": "Sub soil investigation for laying of rising main including jack pushing and pipe-carrying bridge under Durgapur W/S Division, PHE Dte., Purba Bardhaman — Khano, Potna, Sanota, Sanota-II & Serorai piped water supply schemes", "client": "M/s. Manash Ghosh", "cost": "", "status": "Delivered" },
+        { "name": "Sub soil investigation for the expansion of RMC plant, UltraTech, New Town", "client": "Omega Lab Testing Services Pvt. Ltd.", "cost": "", "status": "Delivered" },
+        { "name": "Sub soil investigation for proposed 1.0 MLD effluent treatment plant at I.D. Hospital, Beleghata, Kolkata", "client": "Effluent & Water Treatment Engineers (P) Ltd.", "cost": "", "status": "Delivered" },
+        { "name": "Sub soil investigation of OHR under JJM with allied works in Patashpur-I Block, Purba Medinipur Division, PHE Dte. — Belda, Shaula Bheri, Dangar Tulsi, Makrampur, Paharpur & Kulrakhi PWSS", "client": "Mackintosh Burn Limited (A Govt. of West Bengal Enterprise)", "cost": "", "status": "Delivered" },
+        { "name": "Geotechnical investigation of proposed bridge at Das Para Mukundapur over Gunia Gachiya Canal", "client": "Assistant Engineer (PWD), Jadavpur Sub-Division", "cost": "", "status": "Delivered" },
+        { "name": "Sub-soil investigation for proposed State Guest House Building, Govt. of West Bengal, Plot No. BF-158, Salt Lake, Kolkata", "client": "Assistant Engineer (PWD), Bidhannagar West Sub-Division-I", "cost": "", "status": "Delivered" },
+        { "name": "Soil investigation for proposed conventional RCC bridge at Ch. 81.00 of Dy-15 of KSMC, Amgoria (I) Section, Ketugram-I Block, Purba Bardhaman", "client": "Executive Engineer, Mayurakshi South Canals Division, Santiniketan, Birbhum", "cost": "", "status": "Delivered" },
+        { "name": "Geotechnical investigation for construction of 2 nos. RCC bridges at Kishorchak over Murial Khal and Bardabar of I&W Dte.", "client": "Sub-Divisional Officer, Panskura Sub-Division-I, Purba Medinipur", "cost": "", "status": "Delivered" }
+      ]
+    },
+    {
+      "id": "highway-bridge",
+      "title": "Highway & Bridge Projects",
+      "color": "#FF7A1A",
+      "projects": [
+        { "name": "Construction of roads in Bankura — Mandir More to Ghorasole (7.031 km), Astasole More to Paschim Rajpur (7.032 km), Sarang Sogra to Goyalmuri (4.986 km) & Khutabandha to Ratanpur (11.040 km)", "client": "Paschimanchal Unnayan Parshad, Bankura Division", "cost": "₹24.96 Lakhs", "status": "Delivered" },
+        { "name": "Preparation of DPRs of 19 roads for inclusion under RIDF XXIX", "client": "NABARD Consultancy Services Pvt. Ltd.", "cost": "₹14.27 Crores", "status": "Delivered" },
+        { "name": "DPR for execution of road works at different stretches in the district of Birbhum, West Bengal", "client": "Mackintosh Burn Limited (A Govt. of West Bengal Enterprise)", "cost": "₹10.96 Crores", "status": "Delivered" },
+        { "name": "DPR for execution of road works at different stretches in the district of South 24 Parganas, West Bengal", "client": "Mackintosh Burn Limited (A Govt. of West Bengal Enterprise)", "cost": "₹15.30 Crores", "status": "Delivered" },
+        { "name": "Protection and strengthening of road embankment of Jagatpur–Dharampota Road (0.00–24.60 kmp), Hooghly Construction Sub-Division-II, PWD", "client": "Executive Engineer, PWD, Hooghly Construction Division", "cost": "₹19.97 Crores", "status": "Delivered" },
+        { "name": "Technical appraisal for widening & strengthening of Burdwan–Katwa Road (4 lane), 10.00–55.30 kmp", "client": "Executive Engineer-I, PWD, Burdwan Division", "cost": "₹192.85 Crores", "status": "Delivered" },
+        { "name": "Strengthening of Pursurah–Radhanagar Road (0.00–17.80 km), Hooghly Construction Sub-Division-II, PWD", "client": "Executive Engineer, PWD, Hooghly Construction Division", "cost": "₹15.5 Crores", "status": "Delivered" },
+        { "name": "DPR of Murandihi Bridge over Nachansa–Pratappur Road at Chainage 6.400 km under ADB-assisted PMGSY", "client": "Executive Engineer, Birbhum Division, WBSRDA, Govt. of West Bengal", "cost": "₹21.74 Lakhs", "status": "Delivered" },
+        { "name": "Strengthening of Hatuganj–Purbabishnupur Road (0.00–16.00 kmp), Diamond Harbour Division, PWD, South 24 Parganas", "client": "Executive Engineer, PWD, Diamond Harbour Division", "cost": "₹3.76 Lakhs", "status": "Delivered" },
+        { "name": "Strengthening of Garia–Mathurapur Road (37.00–57.317 kmp), Diamond Harbour Division, PWD, South 24 Parganas", "client": "Executive Engineer, PWD, Diamond Harbour Division", "cost": "₹37.44 Crores", "status": "Delivered" },
+        { "name": "Canning Dock Ghat (Auto Stand) Tiger Project Office to Uttar Taldi Janakalyan More Road (0.00–8.10 kmp), South 24 Parganas Division", "client": "Executive Engineer, PWD, South 24 Parganas Division", "cost": "", "status": "Delivered" },
+        { "name": "DPR for Champahati Railway Station to Uttar Bhag via Piyali Road (approx. 10.00 km)", "client": "Executive Engineer, PWD, South 24 Parganas Division", "cost": "", "status": "Delivered" },
+        { "name": "DPR of Amtala–Baruipur Road (1.25–17.76 kmp) — alignment, elevations, traffic survey, subgrade CBR and pavement design", "client": "Executive Engineer, PWD, South 24 Parganas Division", "cost": "", "status": "Delivered" }
+      ]
+    },
+    {
+      "id": "infrastructure",
+      "title": "Building & Industrial Infrastructure Projects",
+      "color": "#8B5CF6",
+      "projects": [
+        { "name": "DPR preparation for construction of 1000 MT food godown, BENFED Godown at Nimpura WBIIDC Block-I", "client": "NABARD Consultancy Services Pvt. Ltd.", "cost": "₹4.84 Crores", "status": "Delivered" },
+        { "name": "DPR preparation for construction of 6000 MT cold storage, Patrasayar TCAMS Ltd, Bankura", "client": "NABARD Consultancy Services Pvt. Ltd.", "cost": "₹24.67 Crores", "status": "Delivered" }
+      ]
+    },
+    {
+      "id": "water-rejuvenation",
+      "title": "Water Bodies Rejuvenation Projects",
+      "color": "#0EA5E9",
+      "projects": [
+        { "name": "Rejuvenation of large water bodies for betterment of livelihood of surrounding villages", "client": "Paschimanchal Unnayan Parshad, Jhargram Division", "cost": "₹22 Crores", "status": "Ongoing" }
+      ]
+    },
+    { "id": "environmental", "title": "Environmental Projects", "color": "#16A34A", "projects": [] },
+    { "id": "laboratory", "title": "Geotechnical Testing Laboratory Projects", "color": "#0D9488", "projects": [] },
+    { "id": "beautification", "title": "Beautification & Other Projects", "color": "#D946EF", "projects": [] }
+  ]
+}

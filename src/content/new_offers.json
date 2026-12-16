@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "title": "NABL Lab Testing Package",
+      "desc": "Comprehensive soil investigation + IS 2720 series testing bundle — quick turnaround, computerized reports, NABL-accredited results accepted by all govt. bodies.",
+      "badge": "Most Popular",
+      "badgeColor": "#16A34A",
+      "icon": "🔬",
+      "color": "#16A34A",
+      "features": ["Full IS 2720 test suite", "Computerized NABL reports", "3–5 day turnaround", "Accepted by PWD, NKDA, KMC"]
+    },
+    {
+      "title": "Highway DPR Package",
+      "desc": "End-to-end Detailed Project Report preparation for road projects — alignment, traffic study, pavement design, BOQ, drawings and submission-ready documentation.",
+      "badge": "New",
+      "badgeColor": "#FF7A1A",
+      "icon": "🛣️",
+      "color": "#FF7A1A",
+      "features": ["Topographic & traffic survey", "IRC/IS pavement design", "Complete BOQ & drawings", "NABARD/PWD format DPR"]
+    },
+    {
+      "title": "Geotechnical Investigation",
+      "desc": "Complete sub-soil investigation from bore holes and SPT to bearing capacity analysis — IS-code compliant reports for foundations, bridges and infrastructure projects.",
+      "badge": "30+ Yrs Experience",
+      "badgeColor": "#2447D6",
+      "icon": "🪨",
+      "color": "#2447D6",
+      "features": ["Borehole drilling & SPT", "Core sampling & logging", "Bearing capacity analysis", "IS-code compliant reports"]
+    }
+  ]
+}

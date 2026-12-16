@@ -1,0 +1,38 @@
+{
+  "intro": "Our state-of-the-art laboratory is equipped with advanced instruments and infrastructure to conduct a comprehensive range of soil, rock, and material testing in accordance with relevant IS codes and international standards. Backed by experienced professionals and NABL accreditation, our lab ensures accurate, reliable, and timely results to support geotechnical investigations, quality control, and engineering design.",
+  "tests": [
+    { "sl": 1, "scope": "Natural Moisture Content", "standard": "IS 2720 – P2 (Sec.1)-1973, Reaff. 2010", "apparatus": "Moisture cans, Weighing balance, Oven" },
+    { "sl": 2, "scope": "Sieve Analysis", "standard": "IS 2720 – P4, Clause 4, 1985, Reaff. 2010", "apparatus": "Sieve shaker, IS Sieves (coarse & fine), Weighing balance, Brush" },
+    { "sl": 3, "scope": "Hydrometer", "standard": "IS 2720 – P4, Clause 5.2, 1985, Reaff. 2010", "apparatus": "Hydrometer, Sedimentation cylinder, Dispersing agent, Thermometer" },
+    { "sl": 4, "scope": "Liquid Limit", "standard": "IS 2720 – P5, Clause 6, 1985, Reaff. 2010", "apparatus": "Casagrande apparatus, Grooving tool, Spatula, Moisture cans" },
+    { "sl": 5, "scope": "Plastic Limit", "standard": "IS 2720 – P5, Clause 7, 1985, Reaff. 2010", "apparatus": "Glass plate, Spatula, Moisture cans, Oven" },
+    { "sl": 6, "scope": "Shrinkage Limit", "standard": "IS 2720 – P6, 1972, Reaff. 2011", "apparatus": "Shrinkage dish, Shrinkage limit apparatus, Weighing balance, Oven" },
+    { "sl": 7, "scope": "Specific Gravity", "standard": "IS 2720 – P3 (Sec.1)-1980, Reaff. 2011", "apparatus": "Pycnometer, Weighing balance, Oven, Desiccator" },
+    { "sl": 8, "scope": "Unconfined Compressive Strength", "standard": "IS 2720 – P10, 1991, Reaff. 2010", "apparatus": "Unconfined compression apparatus (Load frame), Proving ring or load cell" },
+    { "sl": 9, "scope": "Direct Shear Test", "standard": "IS 2720 – P13, 1986, Reaff. 2011", "apparatus": "Direct shear apparatus, Loading frame, Proving ring/load cell, Dial gauges" },
+    { "sl": 10, "scope": "Standard Proctor Compaction Test", "standard": "IS 2720 – P7, Clause 5.1, 1980, Reaff. 2011", "apparatus": "Proctor mold with collar, Rammer (2.6 kg), Balance, Oven, Straight edge" },
+    { "sl": 11, "scope": "Modified Proctor Compaction Test", "standard": "IS 2720 – P8, Clause 5.1, 1983, Reaff. 2010", "apparatus": "Proctor mold with collar, Rammer (4.9 kg), Balance, Oven, Straight edge" },
+    { "sl": 12, "scope": "California Bearing Ratio (Lab CBR)", "standard": "IS 2720 – P16, 1987, Reaff. 2011", "apparatus": "CBR testing machine, Mould with collar & base plate, Rammer, Dial gauge" },
+    { "sl": 13, "scope": "Free Swell Index", "standard": "IS 2720 – P40, 1977, Reaff. 2011", "apparatus": "Two graduated cylinders (100 ml), Oven, Balance, Distilled water" },
+    { "sl": 14, "scope": "Triaxial Test (Unconsolidated Undrained)", "standard": "IS 2720 – P11, 1993, Reaff. 2007", "apparatus": "Triaxial cell, Loading frame, Pressure control unit, Proving ring/load cell, Dial gauges" },
+    { "sl": 15, "scope": "Consolidation Test", "standard": "IS 2720 – P15, 1965, Reaff. 2011", "apparatus": "Consolidometer (Oedometer), Dial gauge, Loading frame, Water bath, Weighing balance" }
+  ],
+  "soilApparatus": [
+    { "name": "Casagrande Apparatus", "use": "Liquid Limit Test", "image": "/images/lab/casagrande.jpg" },
+    { "name": "CBR Testing Machine", "use": "California Bearing Ratio Test", "image": "/images/lab/cbr.webp" },
+    { "name": "Consolidation Test Apparatus", "use": "Consolidation Test", "image": "/images/lab/consolidation.jpg" },
+    { "name": "Digital Balance", "use": "Precise Weight Measurement", "image": "/images/lab/digital-balance.jpg" },
+    { "name": "Direct Shear Apparatus", "use": "Direct Shear Test", "image": "/images/lab/direct-shear.jpg" },
+    { "name": "Hot Air Oven", "use": "Moisture Content & Drying", "image": "/images/lab/hot-air-oven.jpg" },
+    { "name": "Load Frame", "use": "Triaxial, UCS & UU Tests", "image": "/images/lab/load-frame.jpg" },
+    { "name": "pH Meter for Soil", "use": "In-situ pH Test", "image": "/images/lab/ph-meter-soil.jpg" },
+    { "name": "Test Sieves", "use": "Grain Size Analysis", "image": "/images/lab/test-sieve.jpg" }
+  ],
+  "envApparatus": [
+    { "name": "BOD Incubator", "use": "BOD Analysis of Water Samples", "image": "/images/lab/bod-incubator.webp" },
+    { "name": "COD Digester (Open Reflux)", "use": "COD Analysis of Water Samples", "image": "/images/lab/cod-digester.webp" },
+    { "name": "Conductivity Meter", "use": "Water Sample Testing", "image": "/images/lab/conductivity-meter.jpg" },
+    { "name": "pH Meter", "use": "Water Sample Testing", "image": "/images/lab/ph-meter-water.webp" },
+    { "name": "Turbidity Meter", "use": "Water Sample Testing", "image": "/images/lab/turbidity-meter.jpg" }
+  ]
+}

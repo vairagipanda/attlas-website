@@ -1,0 +1,48 @@
+{
+  "sections": [
+    {
+      "id": "geotechnical-sites",
+      "title": "Geotechnical Project Sites",
+      "color": "#2447D6",
+      "photos": [
+        { "src": "/images/gallery/geotech/bardham-soil-site.jpeg", "caption": "Bardhaman Soil Site" },
+        { "src": "/images/gallery/geotech/bareya-2.jpg", "caption": "Bareya-II AIRP Site, Nadia" },
+        { "src": "/images/gallery/geotech/beleghata-id-kolkata.jpg", "caption": "I.D. Hospital, Beleghata, Kolkata" },
+        { "src": "/images/gallery/geotech/chinsurah-hooghly.jpg", "caption": "Chinsurah, Hooghly Site" },
+        { "src": "/images/gallery/geotech/cuttack-bh-2.jpeg", "caption": "Cuttack Bore Hole 2" },
+        { "src": "/images/gallery/geotech/cuttack-bh-1.jpeg", "caption": "Cuttack Site BH-1" },
+        { "src": "/images/gallery/geotech/haldia-2.jpg", "caption": "Haldia Site 2" },
+        { "src": "/images/gallery/geotech/haldia.jpg", "caption": "Haldia Site" },
+        { "src": "/images/gallery/geotech/karanja-bandh.jpg", "caption": "Karanja Bandh Project Site" },
+        { "src": "/images/gallery/geotech/khano-bore-hole.jpeg", "caption": "Khano Bore Hole" },
+        { "src": "/images/gallery/geotech/khano-road-side.jpeg", "caption": "Khano Road Side" },
+        { "src": "/images/gallery/geotech/krishnanagar-1.jpeg", "caption": "Krishnanagar Site 1" },
+        { "src": "/images/gallery/geotech/mela-bandh.jpg", "caption": "Mela Bandh Project Site" },
+        { "src": "/images/gallery/geotech/nadia-2.jpeg", "caption": "Nadia Site 2" },
+        { "src": "/images/gallery/geotech/nadia-3.jpeg", "caption": "Nadia Site 3" },
+        { "src": "/images/gallery/geotech/nadia.jpeg", "caption": "Nadia Site" },
+        { "src": "/images/gallery/geotech/potna-1.jpg", "caption": "Potna Site I" },
+        { "src": "/images/gallery/geotech/routh-bandh.jpg", "caption": "Routh Bandh Project Site" },
+        { "src": "/images/gallery/geotech/sanota-2.jpg", "caption": "Sanota-II Site" },
+        { "src": "/images/gallery/geotech/sanota.jpg", "caption": "Sanota Site" },
+        { "src": "/images/gallery/geotech/serorai.jpg", "caption": "Serorai Site" },
+        { "src": "/images/gallery/geotech/subarna-behar.jpg", "caption": "Subarnabihar Site" },
+        { "src": "/images/gallery/geotech/tungi-1.jpg", "caption": "Tungi Site 1" }
+      ]
+    },
+    {
+      "id": "highway-insitu-testing",
+      "title": "Highway & In-Situ Testing Works",
+      "color": "#FF7A1A",
+      "photos": [
+        { "src": "/images/gallery/highway/ev2-plate-load-santragachi.jpeg", "caption": "EV2 Plate Load Test — Santragachi–Kharagpur 4th Line, SER" },
+        { "src": "/images/gallery/highway/fwd-sh16.jpeg", "caption": "FWD Test at SH-16 (Quadramark)" },
+        { "src": "/images/gallery/highway/vane-shear-lanka-silchar.jpeg", "caption": "In-Situ Vane Shear Test — FLS for New BG Line, Lanka to Silchar, Assam" },
+        { "src": "/images/gallery/highway/plate-load-bagnan.jpeg", "caption": "Plate Load Test, Bagnan" },
+        { "src": "/images/gallery/highway/rail-project.jpeg", "caption": "Railway Project Site" },
+        { "src": "/images/gallery/highway/total-station-joka-taratala.jpeg", "caption": "Total Station Survey — Joka–Taratala Metro" },
+        { "src": "/images/gallery/highway/traffic-survey-kalyani.jpeg", "caption": "Traffic Survey — Kalyani Iswar Gupta Bridge, Nadia" }
+      ]
+    }
+  ]
+}

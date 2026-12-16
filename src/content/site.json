@@ -1,0 +1,40 @@
+{
+  "name": "Attlas Engineers N Constructors Pvt. Ltd.",
+  "shortName": "ATTLAS",
+  "tagline": "Innovative Solutions for a Stronger Tomorrow.",
+  "founded": 1993,
+  "certifications": [
+    "IS/ISO 9001:2015",
+    "ISO 14001:2015",
+    "ISO 45001:2018",
+    "NABL Accredited Laboratory"
+  ],
+  "phones": [
+    "033-2416 3444",
+    "8420875280",
+    "7980917692"
+  ],
+  "whatsapp": "918420875280",
+  "emails": [
+    "atlasengineers.kol@gmail.com",
+    "atlasengg123@gmail.com",
+    "atlasengg.dir@gmail.com"
+  ],
+  "corporateOffice": {
+    "label": "Corporate Office",
+    "address": "310 Modern Park, Survey Park, Kolkata - 700075",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=310+Modern+Park+Survey+Park+Kolkata+700075"
+  },
+  "registeredOffice": {
+    "label": "Registered Office",
+    "address": "310 Modern Park, Santoshpur, Kolkata - 700075",
+    "mapUrl": "https://www.google.com/maps/place/22%C2%B029'21.8%22N+88%C2%B023'18.1%22E/@22.4893946,88.3857917,17z"
+  },
+  "laboratory": {
+    "label": "Laboratory",
+    "address": "310 Modern Park, Santoshpur, Kolkata - 700075",
+    "mapUrl": "https://www.google.com/maps/place/22%C2%B029'21.8%22N+88%C2%B023'18.1%22E/@22.4893946,88.3857917,17z"
+  },
+  "brochure": "/brochure.pdf",
+  "mapEmbed": "https://maps.google.com/maps?q=22.4893946,88.3883666&z=17&output=embed"
+}

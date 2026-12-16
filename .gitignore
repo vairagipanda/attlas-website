@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+preview.log
+
+# Local backups & scratch
+src_backup_*/
+_authfix_backups/
+*.backup_*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
